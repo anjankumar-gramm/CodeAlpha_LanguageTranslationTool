@@ -77,10 +77,11 @@ def translate():
             "error": "Translation timed out. Please try again."
         }), 504
 
-    except requests.RequestException:
-        return jsonify({
-            "error": "Could not connect to the translation service."
-        }), 502
+    except requests.RequestException as exc:
+    print(f"MyMemory API Error: {exc}", flush=True)
+    return jsonify({
+        "error": "Could not connect to the translation service."
+    }), 502
 
     except (KeyError, ValueError):
         return jsonify({
