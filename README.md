@@ -8,7 +8,7 @@ A modern, responsive language translation web application built with Flask, HTML
 
 ## 📸 Application Preview
 
-![Lingua Language Translator](Screenshot%202026-12-25%20123121.png)
+![Lingua Language Translator](screenshots/lingua-homepage.png)
 
 ## ✨ Features
 
