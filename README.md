@@ -6,6 +6,10 @@ A modern, responsive language translation web application built with Flask, HTML
 
 **[Try Lingua Translator](https://lingua-translator-murex.vercel.app/)**
 
+## 📸 Application Preview
+
+![Lingua Language Translator](Screenshot%202026-12-25%20123121.png)
+
 ## ✨ Features
 
 - Multi-language text translation
